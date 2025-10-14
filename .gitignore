@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+tests/integrations_tests
+.idea
+gui_tools/build
+gui_tools/dist
+.coverage
+system_test.sh
+build
+htmlcov
+dist
+.DS_Store
+.ipynb_checkpoints
