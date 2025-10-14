@@ -2,7 +2,7 @@ install:
 	pip install --use-feature=in-tree-build .
 
 unit_tests:
-	python3 -m pytest tests
+	poetry run python3 -m pytest tests
 
 package_build:
 	poetry build
