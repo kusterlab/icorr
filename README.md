@@ -30,7 +30,7 @@ omega = icorr.omega(x,y)
 
 # Calculate p values either by numerical (slow) or beta (fast) approximation
 p_value = pvalues_numerical_approximation(icv, omega)
-fdr_correction = pvalues_beta_approximation(icv, omega)
+p_value = pvalues_beta_approximation(icv, omega)
 
 # Plot the x and y data in a coherence map
 icorr.coherence_map(x, y)
