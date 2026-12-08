@@ -28,7 +28,7 @@ jobs:
       run: poetry install
     - name: Generate coverage report
       run: |
-        poetry run pytest --cov=picked_group_fdr --cov-report xml --cov-report term -s tests/unit_tests
+        poetry run pytest --cov=icorr --cov-report xml --cov-report term -s tests/unit_tests
     - name: Upload coverage to Codecov
       uses: codecov/codecov-action@v5
       with:
